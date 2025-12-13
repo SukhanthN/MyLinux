@@ -17,3 +17,7 @@ ping google.com
 ```
 netstat -tuln
 ```
+## Packet-path tracing
+```
+traceroute s3.ap-south-1.amazonaws.com
+```
